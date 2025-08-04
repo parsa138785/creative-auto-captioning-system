@@ -1,0 +1,53 @@
+# سیستم اتوکپشنینگ خلاقانه - وابستگی‌ها
+# Auto-Captioning System Dependencies
+
+# پردازش ویدئو و صدا / Video and Audio Processing
+ffmpeg-python>=0.2.0
+moviepy>=1.0.3
+opencv-python>=4.8.0
+pillow>=10.0.0
+
+# پردازش صوتی / Audio Processing
+openai-whisper>=20231117
+librosa>=0.10.0
+soundfile>=0.12.0
+
+# بینایی کامپیوتر / Computer Vision
+ultralytics>=8.0.0
+mediapipe>=0.10.0
+
+# پردازش زبان طبیعی و LLM / NLP and LLM
+transformers>=4.35.0
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+langchain>=0.0.350
+pydantic>=2.0.0
+openai>=1.0.0
+
+# تشخیص صحنه / Scene Detection
+scenedetect>=0.6.0
+
+# کتابخانه‌های کمکی / Utility Libraries
+numpy>=1.24.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+tqdm>=4.65.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# وب و رابط کاربری / Web and UI (اختیاری)
+flask>=2.3.0
+flask-cors>=4.0.0
+streamlit>=1.28.0
+
+# آزمایش و توسعه / Testing and Development
+pytest>=7.4.0
+pytest-cov>=4.1.0
+black>=23.0.0
+flake8>=6.0.0
+
+# سایر / Others
+python-dateutil>=2.8.0
+pytz>=2023.3
+
